@@ -2,7 +2,7 @@
 
 Answers questions about the 1994 Census database with pandas: race distribution, average age of men, share of bachelor's degrees, income split by education level, minimum weekly hours, and the country with the highest share of high earners.
 
-This is project 1 of the four freeCodeCamp **Data Analysis with Python** certification projects. The notebook holds the solution and the official freeCodeCamp unit tests that grade it.
+This is project 2 of the five freeCodeCamp **Data Analysis with Python** certification projects. The notebook holds the solution and freeCodeCamp's grading values, packed into two test methods instead of the ten freeCodeCamp ships.
 
 ## What it does
 
@@ -23,7 +23,7 @@ adult.data.csv, loaded straight from the freeCodeCamp boilerplate repository
 
 | File | What it is |
 | --- | --- |
-| `2-Demographic-Data-Analyzer.ipynb` | The notebook: solution cells plus the official freeCodeCamp test suite |
+| `2-Demographic-Data-Analyzer.ipynb` | The notebook: solution cells plus a two-test version of freeCodeCamp's grading tests |
 | `requirements.txt` | The packages the notebook imports |
 
 ## Run it
@@ -41,7 +41,7 @@ The same notebook is also on Google Colab: https://colab.research.google.com/dri
 
 ## Notes
 
-- The tests in the last cell are the ones freeCodeCamp ships with the project, unmodified.
+- The tests in the last cell check the same expected values as freeCodeCamp's ten grading tests, packed into two methods. They are a shortened version, not the boilerplate file unmodified. The CI job runs this repository's own suite in `test_demographic_data.py`, not freeCodeCamp's.
 - The data is the freeCodeCamp boilerplate data set, not personal data.
 
 ## The working module
