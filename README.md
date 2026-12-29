@@ -43,3 +43,20 @@ The same notebook is also on Google Colab: https://colab.research.google.com/dri
 
 - The tests in the last cell are the ones freeCodeCamp ships with the project, unmodified.
 - The data is the freeCodeCamp boilerplate data set, not personal data.
+
+## The working module
+
+The notebook is the answer as freeCodeCamp wants it. `demographic_data.py` answers the same ten questions as a module, with the real census extract committed beside it (`adult.data.csv`, 32,561 rows):
+
+```bash
+python demographic_data.py      # prints the ten answers
+python -m unittest -v           # 10 tests, one per question
+```
+
+Real values from this data: race counts 27816 / 3124 / 1039 / 311 / 271, average age of men **39.4**, bachelor's degrees **16.4%**, higher education earning over 50K **46.5%** against **17.4%** without, minimum weekly hours **1**, of whom **10.0%** earn over 50K, highest-earning country **Iran at 41.9%**, and the top occupation for high earners in India is **Prof-specialty**. The tests assert these numbers, so a change in the data or the logic fails the build instead of quietly changing an answer.
+
+## Interview question
+
+**Why is the percentage of high earners among the fewest-hours workers computed over people at exactly the minimum, not over "low hours" people?**
+
+Because a threshold turns a continuous column into a group with a boundary, and every boundary choice is a claim. Taking everyone below some cutoff would mix people working 1 hour with people working 20 and call it one group; taking exactly the minimum is a well-defined set (17 people here) that the question literally asks about. The honest caveat is that 17 people is a tiny sample, which is why the number is reported with its denominator in mind rather than as a law.
