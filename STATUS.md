@@ -5,7 +5,7 @@
 | Notebook solution | done | `2-Demographic-Data-Analyzer.ipynb` |
 | Working module | done | `demographic_data.py`, ten answers from the real extract |
 | Data | real | `adult.data.csv`, 32,561 rows, the freeCodeCamp boilerplate file |
-| Tests | done, 10 | `test_demographic_data.py`, one per question, run in CI |
+| Tests | done, 9 | `test_demographic_data.py`, covering the ten questions, run in CI |
 
 ## Mastery
 
