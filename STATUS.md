@@ -13,5 +13,5 @@
 | --- | --- | --- |
 | Uploaded | done | this repository |
 | Explained | done | the README lists every answer with its value and explains the minimum-hours denominator |
-| Practiced | done | the module computes all ten answers and the tests pin them |
-| Mastered | **not claimed** | would need a different census extract analysed without the question list, then checked for the same kinds of bias |
+| Practiced | **not recorded** | the rule is that this level needs Youssef to have solved an exercise himself; nothing stored here is evidence of that |
+| Mastered | **not recorded** | needs evidence beyond the level above, and the cell stays empty without it |
